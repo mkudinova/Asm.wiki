@@ -93,7 +93,7 @@ chmod +x 1.txt - чтобы можно было исполнять файл
 
 
 **Задача 5. Контест "NASM x86_64"**
-На http://judge.mipt.ru/arch.html. Можно использовать код с https://github.com/mkudinova/Asm/blob/main/printf
+На http://judge.mipt.ru/arch.html. Нужно решить хотя бы половину. Вторая половина будет засчитываться как еще одна задача. Можно использовать код с https://github.com/mkudinova/Asm/blob/main/printf
 
 
 **Задача 6. Hack a.out file**
