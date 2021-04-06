@@ -121,6 +121,7 @@ chmod +x 1.txt - чтобы можно было исполнять файл
 
 Измененный файл a.out должен запускаться и выводить "Sapere aude!" вместо "Hello world!".
 
+Можно использовать пример из https://github.com/mkudinova/Asm/blob/main/Open-read-write%20in%20C , но лучше использовать не системные вызовы Linux (как в этом примере), а обычные библиотечные функции Си (например, любые из fopen, fclose, fread, fwrite, fprintf, fscanf, fgetc, fputc, fgetpos, ftell, fsetpos, fseek, rewind и т.д.; подробности покажет "man 3 имя_функции", русский вариант, например, тут https://www.opennet.ru/man.shtml?topic=fseek).
 
 **Задача 7. Hack a function**
 
