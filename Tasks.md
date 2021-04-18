@@ -147,7 +147,10 @@ hacker_func() - делает так, чтобы все вызовы honest_func_
 4) знания о порядке хранения байт в памяти (little-endian),
 
 5) знания о размере страниц памяти (можете считать 0x1000 или честно вызвать sysconf(_SC_PAGE_SIZE) - для корректного вызова mprotect()),
-Например,
+
+Желательно использовать дебаггер (не обязательно, но с ним проще).
+
+Пример,
 
 size_t page_size = sysconf(_SC_PAGE_SIZE);
 
@@ -157,7 +160,7 @@ res = mprotect(base, page_size, PROT_READ | PROT_WRITE | PROT_EXEC);
 // https://shanetully.com/2013/12/writing-a-self-mutating-x86_64-c-program/ 
 // https://stackoverflow.com/questions/7447013/how-to-write-self-modifying-code-in-c
 
-Желательно использовать дебаггер (не обязательно, но с ним проще).
+
 
 
 НЕ ЗАБЫВАЙТЕ:
